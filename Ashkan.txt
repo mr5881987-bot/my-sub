@@ -1,1 +1,1 @@
-vless://780d97d1-2a46-4e0b-2ba5-d4ce642ea79a@game.celvixo.ir:2087?path=%2F&security=none&encryption=none&host=cp.xelzano.ir&type=ws#Vip%20%E2%9A%9C
+vless://caf3c7dd-4767-46be-6242-1ec16969daa1@s2.yorqino.ir:2087?pcs=07e12204f51fac4d02aba70331394e4b552c9b2b4a647b2be5f96e56087bc580&alpn=h2%2Chttp%2F1.1%2Ch3&fp=chrome&type=xhttp&sni=s2.yorqino.ir&mode=auto&path=%2FBetForward&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=s2.yorqino.ir&allowInsecure=0#Vip%20%E2%9A%9C
