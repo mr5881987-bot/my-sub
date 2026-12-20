@@ -1,1 +1,0 @@
-vless://a9548874-2555-45a7-ba14-3662924d04ae@13.140.83.125:32133?security=reality&encryption=none&pbk=rmwLy_HRbMrwENhsXoLNVc4gROhT-8vRMq9KH4QAakA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=50be11792f2ff2c6#Vip%20%E2%9A%9C
